@@ -2,7 +2,7 @@
 
 **Windows 桌宠 · 简体中文 / English · 免安装**
 
-我家猫叫汪汪。对，真的是只猫。我用 AI 把它做成了一个 Windows 桌宠，纯粹是做着玩，觉得挺有意思，就想分享给大家。你可以给它起个新名字，喂根猫条，等它睡着了再盖上小被子。想摸肚皮也行，记得数到五就收手。
+我家猫叫汪汪。我用 AI 把它做成了一个 Windows 桌宠，纯粹是做着玩，觉得挺有意思，就想分享给大家。你可以给它起个新名字，喂根猫条，等它睡着了再盖上小被子。想摸肚皮也行，记得数到五就收手。
 
 <p align="center">
   <img src="./snack.gif" alt="手挤猫条喂汪汪 / Giving a treat" width="208">
@@ -10,7 +10,7 @@
   <img src="./hide.gif" alt="躲进屏幕边缘 / Hiding at the edge of the desktop" width="208">
 </p>
 
-## 把汪汪带回家
+## 下载
 
 1. 打开本仓库的 **Releases**，在最新版本的 **Assets** 里下载 **`WangWang-Desktop-Cat.zip`**。
 2. 右键选择「全部解压」，进入解压后的文件夹，双击 `CatDesk.exe`。汪汪会在屏幕右下角挥爪。
